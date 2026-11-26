@@ -39,7 +39,7 @@ function Detail() {
     <OpsShell
       title={`${d.id} · ${catLabel(d.category)}`}
       crumb={d.id}
-      action={
+      actions={
         <Button variant="destructive" size="sm" onClick={handleDelete} className="gap-1.5">
           <Trash2 className="size-4" /> Delete Report
         </Button>

@@ -1,4 +1,5 @@
-import type { Category, Defect, Status, Urgency, Weights } from "./types";
+import type { Defect, Status, Urgency } from "./types";
+import type { Weights } from "./priority";
 import type { DB, NewReport } from "./store";
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || "/api";
